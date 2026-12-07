@@ -510,6 +510,7 @@ PROXY_READ_TIMEOUT=60;
 ACCESS_LOG=off;
 ACCESS_LOG_INCLUDE_HOST=off;            # アクセスログにvhostを含める（goaccess用 => log-format=VCOMBINEDを使用）
 REDIRECT_CODE=307                       # 1.20.1まではデフォルトで301でした
+SSL_PROTOCOLS="TLSv1.2 TLSv1.3"         # e.g. "TLSv1.3" to disable TLS 1.2
 
 ```
 

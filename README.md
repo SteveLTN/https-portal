@@ -555,6 +555,7 @@ PROXY_READ_TIMEOUT=60;
 ACCESS_LOG=off;
 ACCESS_LOG_INCLUDE_HOST=off;            # include vhost in access log (useful for goaccess => use log-format=VCOMBINED)
 REDIRECT_CODE=307                       # Was 301 by default until 1.20.1
+SSL_PROTOCOLS="TLSv1.2 TLSv1.3"         # e.g. "TLSv1.3" to disable TLS 1.2
 ```
 
 #### Websocket
